@@ -7,6 +7,7 @@ import { useStore } from '../store';
 import { HandGesture } from '../types';
 import TreeParticles from './TreeParticles';
 import FloatingPhotos from './FloatingPhotos';
+import { FantasyCreatures } from './FantasyCreatures';
 
 const GenerateSnowTexture = () => {
   const canvas = document.createElement('canvas');
@@ -628,6 +629,8 @@ const SceneContent: React.FC = () => {
         <TopStar formationFactor={formationFactor} />
         <TreeParticles formationFactor={formationFactor} />
         <FloatingPhotos formationFactor={formationFactor} gesture={gesture} />
+        {/* ADDED FANTASY CREATURES */}
+        <FantasyCreatures />
       </group>
 
       <NaturalSnowEnvironment />
